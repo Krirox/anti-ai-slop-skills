@@ -20,7 +20,7 @@ This skill resists the average. Every default the model wants to reach for is su
 
 ---
 
-## The 4 root causes of slop
+## The 4 root causes of slop in AI
 
 Every slop tell traces back to one of these:
 
